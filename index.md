@@ -32,13 +32,13 @@ Instead of presenting just one number, it provides a forecast range that helps y
 
 Getting started is straightforward:
 
-**1. Enter Historical Velocities**
+- **Enter Historical Velocities:**
 Provide at least five past iteration velocity values. Use your team's actual delivery history as the foundation for the forecast.
 
-**2. Specify Planned Iterations**
+- **Specify Planned Iterations:**
 Enter the number of iterations remaining in your planning horizon, from 1 to 99.
 
-**3. Get Your Forecast**
+- **Get Your Forecast:**
 Velocity Ranger calculates the expected average velocity and its 95% prediction interval, rounding the interval boundaries outwards to whole numbers for practical planning.
 
 ## 4. Built for Better Agile Planning
@@ -65,8 +65,7 @@ Whether you're a Scrum Master, Engineering Manager, Technical Program Manager, P
 
 No complicated spreadsheets. No elaborate configuration. Just historical velocity, planned iterations, and a meaningful forecast.
 
-**Velocity Ranger**
-
+**Velocity Ranger -** 
 Turn past velocity into a clearer picture of what's ahead.
 
 
