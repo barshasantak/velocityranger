@@ -1,8 +1,14 @@
 ## Velocity Ranger
 
+<br>
+
 ## 1. Hero Section
 
 **Predict with confidence. Plan with clarity.**
+
+![velocity ranger](https://raw.githubusercontent.com/barshasantak/velocityranger/main/images/velocityranger-128.png)
+
+<br>
 
 How much can your team realistically deliver in the iterations ahead?
 
