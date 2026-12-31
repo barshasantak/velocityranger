@@ -30,6 +30,10 @@ Instead of presenting just one number, it provides a forecast range that helps y
 
 ## 3. App features
 
+![velocityranger-03](https://raw.githubusercontent.com/barshasantak/velocityranger/main/images/velocityranger-03.png)
+
+<br>
+
 | Feature | How it works |
 |---|---|
 | Live results | realtime calculations, no button click needed |
@@ -51,6 +55,10 @@ Enter the number of iterations remaining in your planning horizon, from 1 to 99.
 - **Get Your Forecast:**
 Velocity Ranger calculates the expected average velocity and its 95% prediction interval, rounding the interval boundaries outwards to whole numbers for practical planning.
 
+![velocityranger-01](https://raw.githubusercontent.com/barshasantak/velocityranger/main/images/velocityranger-01.png)
+
+<br>
+
 | Input | Rules |
 |---|---|
 | Past velocities | At least 5 numbers, each zero or more |
@@ -58,13 +66,23 @@ Velocity Ranger calculates the expected average velocity and its 95% prediction 
 | Decimals | Use a full stop: `20.5`. `20,5` is read as two values |
 | Planned iterations | Whole number from 1 to 99 |
 
+<br>
+
+![velocityranger-02](https://raw.githubusercontent.com/barshasantak/velocityranger/main/images/velocityranger-02.png)
+
+<br>
+
 ## 5. Reading the results
 
 - **Predicted average velocity per iteration:** where the average over the planned iterations is likely to fall.
 - **Total:** the amount of work likely to be completed over all of them.
 - **Single iterations vary more.** In the example, one iteration could reasonably land anywhere from about 9 to 37.
 - **Forecasting one iteration** (`1`) gives the range for that iteration.
-  
+
+![velocityranger-04](https://raw.githubusercontent.com/barshasantak/velocityranger/main/images/velocityranger-04.png)
+
+<br>
+
 ## 6. Built for Better Agile Planning
 
 Velocity Ranger can help you:
@@ -108,7 +126,21 @@ Whether you're a Scrum Master, Engineering Manager, Technical Program Manager, P
 
 No complicated spreadsheets. No elaborate configuration. Just historical velocity, planned iterations, and a meaningful forecast.
 
-## 11. Reporting Issues
+## 11. Error messages
+
+For incorrect velocity value:
+
+![velocityranger-05](https://raw.githubusercontent.com/barshasantak/velocityranger/main/images/velocityranger-05.png)
+
+<br>
+
+For incorrect iterations value:
+
+![velocityranger-06](https://raw.githubusercontent.com/barshasantak/velocityranger/main/images/velocityranger-06.png)
+
+<br>
+
+## 12. Reporting Issues
 You can report any issues here: [https://forms.gle/XDUkjJ2TJzEruakX9](https://forms.gle/XDUkjJ2TJzEruakX9){:target="_blank"}
 
 Please provide clear, detailed information and the correct repository for the issue so it can be properly triaged and addressed. 
