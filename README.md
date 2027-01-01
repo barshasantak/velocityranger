@@ -5,7 +5,7 @@
  
 _Velocity Ranger_ - Turn past velocity into a clearer picture of what's ahead. 
 
-Predict with confidence. Plan with clarity.
+With Velocity Ranger you can: Predict with confidence. Plan with clarity.
 
 Stop relying on guesswork. Start planning with data.
 
