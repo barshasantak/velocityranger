@@ -3,7 +3,7 @@
  
 <br>
  
-Velocity Ranger - Turn past velocity into a clearer picture of what's ahead. 
+_Velocity Ranger_ - Turn past velocity into a clearer picture of what's ahead. 
 
 Predict with confidence. Plan with clarity.
 
