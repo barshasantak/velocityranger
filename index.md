@@ -4,7 +4,7 @@
 
 ## 1. Hero Section
 
-**Predict with confidence. Plan with clarity.**
+**With Velocity Ranger you can: Predict with confidence. Plan with clarity.**
 
 ![velocity ranger](https://raw.githubusercontent.com/barshasantak/velocityranger/main/images/velocityranger-128.png)
 
